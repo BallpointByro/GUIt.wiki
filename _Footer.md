@@ -1,0 +1,1 @@
+As development continues, there will be more options added to each menu, such as Rebasing or FF pulling, for a more reliable GUIt experience.
